@@ -14,13 +14,13 @@
 
 ## 功能截图
 ### 客户端连接服务器
-![](https://cdn.nlark.com/yuque/0/2025/png/40555337/1750133294713-1c3092f7-2ed7-4bef-b2ba-93f5d4675ee8.png)
+![](https://gitee.com/zf-code-system/chat-room/raw/master/images/%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E6%9C%8D%E5%8A%A1%E5%99%A8.png)
 
 ### 发送公聊信息
-![](https://cdn.nlark.com/yuque/0/2025/png/40555337/1750133465130-4af7539e-4720-4d9a-a03e-3d3cb87f3817.png)
+![](https://gitee.com/zf-code-system/chat-room/raw/master/images/%E5%8F%91%E9%80%81%E5%85%AC%E8%81%8A%E4%BF%A1%E6%81%AF.png)
 
 ### 发送私聊信息
-![](https://cdn.nlark.com/yuque/0/2025/png/40555337/1750133643891-52e0c05a-be09-4370-91a2-9d86e036398d.png)
+![](https://gitee.com/zf-code-system/chat-room/raw/master/images/%E5%8F%91%E9%80%81%E7%A7%81%E8%81%8A%E4%BF%A1%E6%81%AF.png)
 
 #  类图关系分析
 ## 服务端项目结构
@@ -64,7 +64,7 @@ ChatRoomClient/
 ```
 
 # UML类图
-![](https://cdn.nlark.com/yuque/0/2025/png/40555337/1750143530180-f785ed3e-a4df-4aaa-94ee-cbb7e62c0571.png)
+![](https://gitee.com/zf-code-system/chat-room/raw/master/images/UML%E7%B1%BB%E5%9B%BE.png)
 
 
 
