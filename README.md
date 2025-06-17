@@ -22,7 +22,7 @@
 ### 发送私聊信息
 ![](https://gitee.com/zf-code-system/chat-room/raw/master/images/%E5%8F%91%E9%80%81%E7%A7%81%E8%81%8A%E4%BF%A1%E6%81%AF.png)
 
-#  类图关系分析
+#  项目结构
 ## 服务端项目结构
 ```plain
 ChatRoomServer/
